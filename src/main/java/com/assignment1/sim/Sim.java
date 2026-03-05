@@ -299,7 +299,7 @@ class CarQueue {
     }
 
     public int getQueueSize() {
-        return queueSize;
+        return (queueSize + 5);
     }
 
     public void insert(Car newestCar) {
